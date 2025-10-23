@@ -64,7 +64,7 @@ Before you begin, ensure you have the following installed:
 **Option A: Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/laravel-pinesui-starter.git
+git clone https://github.com/driyoagung/laravel-pines-ui-starter-kit.git
 cd laravel-pinesui-starter
 ```
 
@@ -485,8 +485,8 @@ This project is open-sourced software licensed under the [MIT license](https://o
 
 If you discover any issues or have questions:
 
--   Open an issue on [GitHub Issues](https://github.com/yourusername/laravel-pinesui-starter/issues)
--   Contact: your-email@example.com
+-   Open an issue on [GitHub Issues](https://github.com/driyoagung/laravel-pines-ui-starter-kit/issues)
+-   Contact: driyo.agung@gmail.com
 
 ## Acknowledgments
 
