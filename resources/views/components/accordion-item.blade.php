@@ -1,6 +1,5 @@
 <div x-data="{ id: $id('accordion') }"
-    :class="{ 'border-neutral-200/60 text-neutral-800': activeAccordion ==
-        id, 'border-transparent text-neutral-600 hover:text-neutral-800': activeAccordion != id }"
+    :class="activeAccordion == id ? 'border-neutral-200/60 text-neutral-800' : 'border-transparent text-neutral-600 hover:text-neutral-800'"
     class="duration-200 ease-out bg-white border rounded-md cursor-pointer group {{ $class }}" x-cloak>
     <button @click="setActiveAccordion(id)"
         class="flex items-center justify-between w-full px-5 py-4 font-semibold text-left select-none">

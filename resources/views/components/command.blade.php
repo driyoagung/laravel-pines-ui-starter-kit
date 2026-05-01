@@ -69,7 +69,7 @@
             });
         },
         initCommand() {
-            this.commandItems = @json(array_merge($suggestions, $settings));
+            this.commandItems = {{ json_encode(array_merge($suggestions, $settings)) }};
             this.commandItemsReorganize();
             this.commandSearchItems();
         }

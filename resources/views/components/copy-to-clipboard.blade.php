@@ -1,5 +1,5 @@
 <div x-data="{
-        copyText: @js($text),
+        copyText: {{ json_encode($text) }},
         copyNotification: false,
         copyToClipboard() {
             navigator.clipboard.writeText(this.copyText);
