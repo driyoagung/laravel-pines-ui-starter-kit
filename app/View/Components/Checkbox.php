@@ -15,6 +15,7 @@ class Checkbox extends Component
     public bool $disabled;
     public string $value;
     public string $class;
+    public array $items;
 
     public function __construct(
         string $id = '',
@@ -23,7 +24,8 @@ class Checkbox extends Component
         bool $checked = false,
         bool $disabled = false,
         string $value = '',
-        string $class = ''
+        string $class = '',
+        array $items = []
     ) {
         $this->id = $id;
         $this->label = $label;
@@ -32,6 +34,7 @@ class Checkbox extends Component
         $this->disabled = $disabled;
         $this->value = $value;
         $this->class = $class;
+        $this->items = $items;
     }
 
     public function render(): View|Closure|string
